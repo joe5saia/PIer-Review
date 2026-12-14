@@ -62,8 +62,11 @@ export async function openEnvironment(id: string, source: string) {
   const connection = new Connection({ command: ["docker", "exec", "-i", name, "/pi-env"] });
   const env = new RemoteExecutionEnv({ connection, id: name, cwd: "/work" });
   const close = async () => {
-    connection.close();
-    await exec("docker", ["rm", "-f", name]);
+    try {
+      await connection.close();
+    } finally {
+      await exec("docker", ["rm", "-f", name]);
+    }
   };
   try {
     const wrote = await env.writeFile("/work/source.md", source, BACKGROUND_CONTEXT);
