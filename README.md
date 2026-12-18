@@ -16,7 +16,7 @@ Taskfile.yml         # Workspace-wide commands
 
 ## Getting started
 
-Use Node **26.12.1** (`.node-version`), pnpm **12.21.0**, Bash and a running local Docker Engine. From the repository root:
+Use Node **26.15.1** (`.node-version`), pnpm **12.21.0**, Bash and a running local Docker Engine. From the repository root:
 
 ```sh
 .agents/setup

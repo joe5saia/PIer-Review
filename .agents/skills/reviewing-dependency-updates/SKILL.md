@@ -68,7 +68,7 @@ pnpm install --frozen-lockfile
 
 1. List each updated package with its old version and its new version. Include each transitive package whose version changed in the lockfile.
 2. For each direct update, read the release notes of each version between the old version and the new version. Do not read only the newest notes. For a GitHub Action, read its releases and its `action.yml`.
-3. Record each change that breaks an API, each deprecation, each changed default and each new requirement, for example a Node version (`.node-version` pins 26.12.1) or a peer dependency.
+3. Record each change that breaks an API, each deprecation, each changed default and each new requirement, for example a Node version (`.node-version` pins 26.15.1) or a peer dependency.
 4. Search the code for the parts that each change touches: `rg <name> apps/pier-review`. Pi Durable and Chord carry the persistence and cancellation model of `src/research.ts`; read their notes on resume, cancellation and stored state closely.
 5. Read the notes of a transitive package when the notes of a direct package refer to them, or when its version moves a large step.
 6. Review each update of a pre-release as a major update. A pre-release can break an API in an update that semver calls a patch.

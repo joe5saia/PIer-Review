@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
-node -e 'if (Number(process.versions.node.split(".")[0]) !== 26) throw Error("Use Node 26")'
+node -e 'const [major, minor, patch] = process.versions.node.split(".").map(Number); if (major !== 26 || minor * 1000 + patch < 15001) throw Error("Use Node 26.15.1 or later 26.x")'
 if [[ -n ${AMP_ORB-} ]]; then
   # Amp orbs: oxlint's allocator reserves more address space than heuristic overcommit allows,
   # and Docker is installed but disabled, with its socket in a group this user's processes lack.

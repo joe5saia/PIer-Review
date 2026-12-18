@@ -4,7 +4,7 @@ Pier Review runs a single-user research desk on your machine. Create a project, 
 
 ## Run the survey without credentials
 
-Use Node **26.12.1** (`.node-version`), pnpm **12.21.0**, Bash, and a running local Docker Engine on Linux x64 or arm64. Docker must be accessible to the user running Pier, and able to bind-mount files from this checkout. Run from the repository root:
+Use Node **26.15.1** (`.node-version`), pnpm **12.21.0**, Bash, and a running local Docker Engine on Linux x64 or arm64. Docker must be accessible to the user running Pier, and able to bind-mount files from this checkout. Run from the repository root:
 
 ```sh
 .agents/setup
