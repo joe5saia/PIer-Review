@@ -24,7 +24,7 @@ Use a disposable project on a Pecia test stage first. Export these credentials f
 | Setting | Used for |
 | --- | --- |
 | `PIER_MODE=live` | Enable real model calls and real Pecia writes. Default: `fixture`. |
-| `OPENAI_API_KEY` | OpenAI Responses access to the configured models (`gpt-5` and `gpt-5-mini` by default). Messages, source excerpts and tool results can reach the provider. |
+| `OPENAI_API_KEY` | OpenAI Responses access to the configured models (`gpt-6.2-sol` and `gpt-6.1-terra` by default). Messages, source excerpts and tool results can reach the provider. |
 | `PECIA_URL`, `PECIA_ORCHESTRATOR_KEY` | HTTPS stage origin and orchestrator bearer for workspace provisioning, tree/file reads and new Markdown pages. |
 | `CF_ACCESS_CLIENT_ID`, `CF_ACCESS_CLIENT_SECRET` | Service-token headers for stages that protect the REST endpoints with Cloudflare Access. |
 | `PECIA_MCP_TOKEN` | Optional, unexpired Pecia OAuth access token with `wiki:read` for project page comments. Without it, no comments tool is advertised. Pier does not refresh tokens. |
